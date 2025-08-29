@@ -1,0 +1,1204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FiberFast Deals - Connecting You to Speed & Savings</title>
+    <meta
+      name="description"
+      content="FiberFast Deals provides lightning-fast internet with local support and real savings. Reliable connections built for modern households & businesses."
+    />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="http://fibrefast.rf.gd/" />
+    <meta
+      property="og:title"
+      content="FiberFast Deals - Connecting You to Speed & Savings"
+    />
+    <meta
+      property="og:description"
+      content="Lightning-fast internet with local support and real savings. Reliable connections built for modern households & businesses."
+    />
+    <meta property="og:image" content="http://fibrefast.rf.gd/og-image.jpg" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="http://fibrefast.rf.gd/" />
+    <meta
+      property="twitter:title"
+      content="FiberFast Deals - Connecting You to Speed & Savings"
+    />
+    <meta
+      property="twitter:description"
+      content="Lightning-fast internet with local support and real savings. Reliable connections built for modern households & businesses."
+    />
+    <meta
+      property="twitter:image"
+      content="http://fibrefast.rf.gd/twitter-image.jpg"
+    />
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>"
+    />
+
+    <style>
+      /* CSS Variables */
+      :root {
+        --primary: #0077b6;
+        --accent: #00b4d8;
+        --light: #90e0ef;
+        --white: #ffffff;
+        --dark: #0b1b2b;
+        --gray: #6c757d;
+        --light-gray: #f8f9fa;
+        --transition: all 0.3s ease;
+        --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        --radius: 8px;
+      }
+
+      /* Reset & Base Styles */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        .wave-animation {
+          animation: none !important;
+        }
+
+        .fade-in {
+          opacity: 1 !important;
+          transform: translateY(0) !important;
+        }
+      }
+
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+          "Segoe UI Symbol";
+        line-height: 1.6;
+        color: var(--dark);
+        background-color: var(--white);
+        overflow-x: hidden;
+      }
+
+      a {
+        color: var(--primary);
+        text-decoration: none;
+        transition: var(--transition);
+      }
+
+      a:hover {
+        color: var(--accent);
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 1.5rem;
+      }
+
+      .section {
+        padding: 5rem 0;
+      }
+
+      .section-title {
+        font-size: 2.5rem;
+        text-align: center;
+        margin-bottom: 3rem;
+        color: var(--primary);
+      }
+
+      .section-subtitle {
+        font-size: 1.25rem;
+        text-align: center;
+        margin-bottom: 3rem;
+        color: var(--gray);
+        max-width: 700px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .btn {
+        display: inline-block;
+        background-color: var(--primary);
+        color: var(--white);
+        padding: 0.75rem 1.5rem;
+        border-radius: var(--radius);
+        font-weight: 600;
+        transition: var(--transition);
+        border: none;
+        cursor: pointer;
+        text-align: center;
+      }
+
+      .btn:hover {
+        background-color: var(--accent);
+        color: var(--white);
+        transform: translateY(-2px);
+        box-shadow: var(--shadow);
+      }
+
+      .btn-large {
+        padding: 1rem 2rem;
+        font-size: 1.1rem;
+      }
+
+      .text-center {
+        text-align: center;
+      }
+
+      /* Header Styles */
+      header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background-color: var(--white);
+        box-shadow: var(--shadow);
+        z-index: 1000;
+        padding: 1rem 0;
+      }
+
+      .header-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+      }
+
+      .logo-text {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--primary);
+      }
+
+      .logo-svg {
+        width: 40px;
+        height: 40px;
+      }
+
+      .nav-menu {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+      }
+
+      .nav-list {
+        display: flex;
+        list-style: none;
+        gap: 2rem;
+      }
+
+      .nav-link {
+        color: var(--dark);
+        font-weight: 500;
+      }
+
+      .nav-link:hover {
+        color: var(--primary);
+      }
+
+      .mobile-toggle {
+        display: none;
+        background: none;
+        border: none;
+        cursor: pointer;
+        font-size: 1.5rem;
+        color: var(--primary);
+      }
+
+      /* Hero Section */
+      .hero {
+        padding-top: 10rem;
+        padding-bottom: 6rem;
+        background: linear-gradient(
+          135deg,
+          var(--primary) 0%,
+          var(--accent) 100%
+        );
+        color: var(--white);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero-content {
+        max-width: 800px;
+        margin: 0 auto;
+        text-align: center;
+        position: relative;
+        z-index: 2;
+      }
+
+      .hero-title {
+        font-size: 3rem;
+        margin-bottom: 1.5rem;
+        line-height: 1.2;
+      }
+
+      .hero-subtitle {
+        font-size: 1.25rem;
+        margin-bottom: 2.5rem;
+        opacity: 0.9;
+      }
+
+      .waves {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 100px;
+        overflow: hidden;
+      }
+
+      .wave {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 200%;
+        height: 100px;
+        background: url('data:image/svg+xml;utf8,<svg viewBox="0 0 1200 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 0v46.29c47.79 22.2 103.59 32.17 158 28 70.36-5.37 136.33-33.31 206.8-37.5 73.84-4.36 147.54 16.88 218.2 35.26 69.27 18 138.3 24.88 209.4 13.08 36.15-6 69.85-17.84 104.45-29.34C989.49 25 1113-14.29 1200 52.47V0z" opacity=".25" fill="%23FFFFFF"/><path d="M0 0v15.81c13 21.11 27.64 41.05 47.69 56.24C99.41 111.27 165 111 224.58 91.58c31.15-10.15 60.09-26.07 89.67-39.8 40.92-19 84.73-46 130.83-49.67 36.26-2.85 70.9 9.42 98.6 31.56 31.77 25.39 62.32 62 103.63 73 40.44 10.79 81.35-6.69 119.13-24.28s75.16-39 116.92-43.05c59.73-5.85 113.28 22.88 168.9 38.84 30.2 8.66 59 6.17 87.09-7.5 22.43-10.89 48-26.93 60.65-49.24V0z" opacity=".5" fill="%23FFFFFF"/><path d="M0 0v5.63C149.93 59 314.09 71.32 475.83 42.57c43-7.64 84.23-20.12 127.61-26.46 59-8.63 112.48 12.24 165.56 35.4C827.93 77.22 886 95.24 951.2 90c86.53-7 172.46-45.71 248.8-84.81V0z" fill="%23FFFFFF"/></svg>');
+        background-size: 1200px 100px;
+      }
+
+      .wave-animation .wave {
+        animation: wave 10s linear infinite;
+      }
+
+      .wave-1 {
+        opacity: 0.5;
+      }
+
+      .wave-2 {
+        animation-delay: -5s;
+        opacity: 0.7;
+      }
+
+      .wave-3 {
+        animation-delay: -2s;
+        opacity: 0.3;
+      }
+
+      @keyframes wave {
+        0% {
+          transform: translateX(0);
+        }
+        50% {
+          transform: translateX(-25%);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+
+      /* Services Section */
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+      }
+
+      .service-card {
+        background: var(--white);
+        border-radius: var(--radius);
+        padding: 2rem;
+        text-align: center;
+        box-shadow: var(--shadow);
+        transition: var(--transition);
+      }
+
+      .service-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+      }
+
+      .service-icon {
+        width: 60px;
+        height: 60px;
+        margin: 0 auto 1.5rem;
+        color: var(--primary);
+      }
+
+      .service-title {
+        font-size: 1.25rem;
+        margin-bottom: 1rem;
+        color: var(--primary);
+      }
+
+      /* Coverage Section */
+      .coverage {
+        background-color: var(--light-gray);
+      }
+
+      .coverage-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+      }
+
+      .isp-logos {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 2rem;
+        margin: 2rem 0;
+      }
+
+      .isp-logo {
+        height: 60px;
+        width: auto;
+        /* filter: grayscale(100%); */
+        opacity: 0.7;
+        transition: var(--transition);
+      }
+
+      .isp-logo:hover {
+        filter: grayscale(0%);
+        opacity: 1;
+      }
+
+      /* About Section */
+      .about-content {
+        max-width: 800px;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      .about-text {
+        font-size: 1.1rem;
+        margin-bottom: 2rem;
+        line-height: 1.8;
+      }
+
+      /* Reviews Section */
+      .reviews {
+        background-color: var(--light-gray);
+      }
+
+      .reviews-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+      }
+
+      .review-card {
+        background: var(--white);
+        border-radius: var(--radius);
+        padding: 2rem;
+        box-shadow: var(--shadow);
+      }
+
+      .review-stars {
+        color: #ffd700;
+        margin-bottom: 1rem;
+        font-size: 1.2rem;
+      }
+
+      .review-text {
+        margin-bottom: 1.5rem;
+        font-style: italic;
+      }
+
+      .review-author {
+        font-weight: 600;
+        color: var(--primary);
+      }
+
+      /* FAQ Section */
+      .faq-container {
+        max-width: 800px;
+        margin: 0 auto;
+      }
+
+      .faq-item {
+        border-bottom: 1px solid #e9ecef;
+        margin-bottom: 1rem;
+      }
+
+      .faq-question {
+        padding: 1.5rem 0;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-weight: 600;
+        font-size: 1.1rem;
+      }
+
+      .faq-question::after {
+        content: "+";
+        font-size: 1.5rem;
+        transition: var(--transition);
+      }
+
+      .faq-item.active .faq-question::after {
+        transform: rotate(45deg);
+      }
+
+      .faq-answer {
+        padding: 0 0 1.5rem;
+        display: none;
+      }
+
+      .faq-item.active .faq-answer {
+        display: block;
+      }
+
+      /* Footer */
+      footer {
+        background-color: var(--dark);
+        color: var(--white);
+        padding: 4rem 0 2rem;
+      }
+
+      .footer-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+      }
+
+      .footer-logo {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin-bottom: 1rem;
+      }
+
+      .footer-logo-svg {
+        width: 30px;
+        height: 30px;
+        color: var(--white);
+      }
+
+      .footer-logo-text {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--white);
+      }
+
+      .footer-copyright {
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 0.9rem;
+      }
+
+      /* Animation Classes */
+      .fade-in {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: opacity 0.6s ease, transform 0.6s ease;
+      }
+
+      .fade-in.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Responsive Styles */
+      @media (max-width: 992px) {
+        .section-title {
+          font-size: 2rem;
+        }
+
+        .hero-title {
+          font-size: 2.5rem;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .nav-menu {
+          position: fixed;
+          top: 80px;
+          right: -100%;
+          background-color: var(--white);
+          width: 80%;
+          height: calc(100vh - 80px);
+          padding: 2rem;
+          flex-direction: column;
+          align-items: flex-start;
+          box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+          transition: var(--transition);
+        }
+
+        .nav-menu.active {
+          right: 0;
+        }
+
+        .nav-list {
+          flex-direction: column;
+          gap: 1.5rem;
+        }
+
+        .mobile-toggle {
+          display: block;
+        }
+
+        .hero-title {
+          font-size: 2rem;
+        }
+
+        .hero-subtitle {
+          font-size: 1.1rem;
+        }
+
+        .isp-logos {
+          gap: 1rem;
+        }
+
+        .isp-logo {
+          height: 40px;
+        }
+      }
+
+      @media (max-width: 576px) {
+        .section {
+          padding: 3rem 0;
+        }
+
+        .section-title {
+          font-size: 1.75rem;
+        }
+
+        .hero {
+          padding-top: 8rem;
+          padding-bottom: 4rem;
+        }
+
+        .btn-large {
+          padding: 0.875rem 1.75rem;
+          font-size: 1rem;
+        }
+
+        .isp-logos {
+          gap: 0.75rem;
+        }
+
+        .isp-logo {
+          height: 30px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="container header-container">
+        <div class="logo">
+          <svg
+            class="logo-svg"
+            viewBox="0 0 50 50"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle cx="25" cy="25" r="20" stroke="#0077B6" stroke-width="2" />
+            <path
+              d="M25 5C25 5 30 10 30 15C30 20 25 25 25 25"
+              stroke="#00B4D8"
+              stroke-width="2"
+            />
+            <path
+              d="M25 5C25 5 35 10 35 20C35 30 25 35 25 35"
+              stroke="#00B4D8"
+              stroke-width="2"
+            />
+            <circle cx="25" cy="25" r="5" fill="#0077B6" />
+          </svg>
+          <span class="logo-text">FiberFast Deals</span>
+        </div>
+
+        <nav class="nav-menu" id="nav-menu">
+          <ul class="nav-list">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#services" class="nav-link">Services</a></li>
+            <li><a href="#coverage" class="nav-link">Coverage</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#reviews" class="nav-link">Reviews</a></li>
+            <li><a href="#faq" class="nav-link">FAQ</a></li>
+          </ul>
+          <a
+            href="http://facebook.com/fiberfastdeals"
+            target="_blank"
+            rel="noopener"
+            class="btn"
+            >Connect on Facebook</a
+          >
+        </nav>
+
+        <button
+          class="mobile-toggle"
+          id="mobile-toggle"
+          aria-label="Toggle navigation"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <h1 class="hero-title fade-in">
+          Lightning-Fast Internet, Local Support, Real Savings
+        </h1>
+        <p class="hero-subtitle fade-in">
+          Reliable connections built for modern households & businesses.
+        </p>
+        <a
+          href="http://facebook.com/fiberfastdeals"
+          target="_blank"
+          rel="noopener"
+          class="btn btn-large fade-in"
+          >Connect With Us on Facebook</a
+        >
+      </div>
+
+      <div class="waves wave-animation">
+        <div class="wave wave-1"></div>
+        <div class="wave wave-2"></div>
+        <div class="wave wave-3"></div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+      <div class="container">
+        <h2 class="section-title fade-in">Our Services</h2>
+        <p class="section-subtitle fade-in">
+          Everything you need for a seamless online experience
+        </p>
+
+        <div class="services-grid">
+          <div class="service-card fade-in">
+            <svg
+              class="service-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M12 20C16.4183 20 20 16.4183 20 12C20 7.58172 16.4183 4 12 4C7.58172 4 4 7.58172 4 12C4 16.4183 7.58172 20 12 20Z"
+                stroke="#0077B6"
+                stroke-width="2"
+              />
+              <path
+                d="M12 16C14.2091 16 16 14.2091 16 12C16 9.79086 14.2091 8 12 8C9.79086 8 8 9.79086 8 12C8 14.2091 9.79086 16 12 16Z"
+                stroke="#00B4D8"
+                stroke-width="2"
+              />
+              <path
+                d="M12 13C12.5523 13 13 12.5523 13 12C13 11.4477 12.5523 11 12 11C11.4477 11 11 11.4477 11 12C11 12.5523 11.4477 13 12 13Z"
+                fill="#0077B6"
+              />
+            </svg>
+            <h3 class="service-title">High-Speed Internet</h3>
+            <p>
+              Blazing-fast fiber internet with symmetrical upload and download
+              speeds for all your needs.
+            </p>
+          </div>
+
+          <div class="service-card fade-in">
+            <svg
+              class="service-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M12 20C16.4183 20 20 16.4183 20 12C20 7.58172 16.4183 4 12 4C7.58172 4 4 7.58172 4 12C4 16.4183 7.58172 20 12 20Z"
+                stroke="#0077B6"
+                stroke-width="2"
+              />
+              <path
+                d="M8 12H16"
+                stroke="#00B4D8"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+              <path
+                d="M12 8V16"
+                stroke="#00B4D8"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+            <h3 class="service-title">Smart Wi-Fi</h3>
+            <p>
+              Whole-home coverage with advanced mesh technology that eliminates
+              dead zones.
+            </p>
+          </div>
+
+          <div class="service-card fade-in">
+            <svg
+              class="service-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect
+                x="2"
+                y="4"
+                width="20"
+                height="16"
+                rx="2"
+                stroke="#0077B6"
+                stroke-width="2"
+              />
+              <path d="M2 8H22" stroke="#00B4D8" stroke-width="2" />
+              <path
+                d="M8 12H16"
+                stroke="#00B4D8"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+            <h3 class="service-title">Cable Bundles</h3>
+            <p>
+              Customizable packages that combine internet with entertainment
+              options for maximum value.
+            </p>
+          </div>
+
+          <div class="service-card fade-in">
+            <svg
+              class="service-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M20 12C20 16.4183 16.4183 20 12 20C7.58172 20 4 16.4183 4 12C4 7.58172 7.58172 4 12 4C16.4183 4 20 7.58172 20 12Z"
+                stroke="#0077B6"
+                stroke-width="2"
+              />
+              <path
+                d="M12 16V12"
+                stroke="#00B4D8"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+              <path
+                d="M12 8H12.01"
+                stroke="#00B4D8"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+            <h3 class="service-title">24/7 Support</h3>
+            <p>
+              Round-the-clock technical assistance from our team of connectivity
+              experts.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coverage Section -->
+    <section class="section coverage" id="coverage">
+      <div class="container coverage-content">
+        <h2 class="section-title fade-in">Our Coverage Partners</h2>
+        <p class="section-subtitle fade-in">
+          We partner with leading providers to bring you the best internet deals
+          nationwide
+        </p>
+
+        <div class="isp-logos">
+          <svg
+            class="isp-logo"
+            viewBox="0 0 100 30"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path d="M20 10h60v10H20z" fill="#6fc13e" />
+            <text
+              x="50"
+              y="20"
+              text-anchor="middle"
+              font-weight="bold"
+              font-size="12"
+              fill="black"
+            >
+              SPECTRUM
+            </text>
+          </svg>
+
+          <svg
+            class="isp-logo"
+            viewBox="0 0 100 30"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle cx="15" cy="15" r="10" fill="#ed1c24" />
+            <text
+              x="50"
+              y="20"
+              text-anchor="middle"
+              font-weight="bold"
+              font-size="12"
+              fill="black"
+            >
+              XFINITY
+            </text>
+          </svg>
+
+          <svg
+            class="isp-logo"
+            viewBox="0 0 100 30"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <rect x="5" y="5" width="20" height="20" fill="#0070c9" />
+            <text
+              x="50"
+              y="20"
+              text-anchor="middle"
+              font-weight="bold"
+              font-size="12"
+              fill="black"
+            >
+              AT&T
+            </text>
+          </svg>
+
+          <svg
+            class="isp-logo"
+            viewBox="0 0 100 30"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <polygon points="10,25 20,5 30,25" fill="#e10098" />
+            <text
+              x="50"
+              y="20"
+              text-anchor="middle"
+              font-weight="bold"
+              font-size="12"
+              fill="black"
+            >
+              VERIZON
+            </text>
+          </svg>
+        </div>
+
+        <p class="section-subtitle fade-in">
+          Expanding coverage across the USA — bringing fast, reliable internet
+          to your area through our trusted partners.
+        </p>
+        <a
+          href="http://facebook.com/fiberfastdeals"
+          target="_blank"
+          rel="noopener"
+          class="btn btn-large fade-in"
+          >Connect on Facebook to Learn More</a
+        >
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container about-content">
+        <h2 class="section-title fade-in">Our Story</h2>
+
+        <div class="about-text fade-in">
+          <p>
+            FiberFast Deals partners with leading internet providers to bring
+            you the best available plans in your area. We believe everyone
+            deserves high-speed internet without hidden fees or complicated
+            contracts.
+          </p>
+
+          <p>
+            Founded by a team of telecommunications experts who were frustrated
+            with the lack of transparency in the industry, we set out to create
+            a different kind of service—one that puts customers first and helps
+            them navigate the complex landscape of internet providers.
+          </p>
+
+          <p>
+            Today, we're proud to help customers across the country find the
+            perfect internet solution through our partnerships with major
+            providers like Spectrum, Xfinity, AT&T, and Verizon.
+          </p>
+        </div>
+
+        <a
+          href="http://facebook.com/fiberfastdeals"
+          target="_blank"
+          rel="noopener"
+          class="btn btn-large fade-in"
+          >Connect With Us on Facebook</a
+        >
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <h2 class="section-title fade-in">What Our Customers Say</h2>
+        <p class="section-subtitle fade-in">
+          Don't just take our word for it—hear from our satisfied customers
+        </p>
+
+        <div class="reviews-grid">
+          <div class="review-card fade-in">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              "FiberFast Deals helped me find the perfect Spectrum plan for my
+              home office. The speeds are incredible and I'm saving over
+              $40/month compared to my previous provider!"
+            </p>
+            <p class="review-author">- Sarah Johnson, Freelancer</p>
+          </div>
+
+          <div class="review-card fade-in">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              "Finally, a service that helps you navigate all the internet
+              options! FiberFast found me a great Xfinity bundle that perfectly
+              fits our family's needs and budget."
+            </p>
+            <p class="review-author">- Michael Torres, Small Business Owner</p>
+          </div>
+
+          <div class="review-card fade-in">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              "As a family with multiple devices streaming simultaneously, we
+              needed reliable fast internet. FiberFast found us an AT&T Fiber
+              plan that delivers exactly what we need."
+            </p>
+            <p class="review-author">- The Chen Family</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+      <div class="container">
+        <h2 class="section-title fade-in">Frequently Asked Questions</h2>
+        <p class="section-subtitle fade-in">
+          Everything you need to know about FiberFast Deals
+        </p>
+
+        <div class="faq-container">
+          <div class="faq-item fade-in">
+            <div class="faq-question">
+              How can I find available providers in my area?
+            </div>
+            <div class="faq-answer">
+              <p>
+                It's easy! Just message us on Facebook with your location, and
+                we'll check availability from all our partner providers
+                (Spectrum, Xfinity, AT&T, Verizon, and more) in your area.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item fade-in">
+            <div class="faq-question">
+              What makes FiberFast Deals different from going directly to
+              providers?
+            </div>
+            <div class="faq-answer">
+              <p>
+                We help you navigate the complex landscape of internet providers
+                and plans. We compare options across multiple providers to find
+                you the best deal for your specific needs and location, saving
+                you time and money.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item fade-in">
+            <div class="faq-question">Is there a cost for your service?</div>
+            <div class="faq-answer">
+              <p>
+                No! Our service is completely free. We get compensated by our
+                provider partners when we connect you with their services, but
+                there's never any cost to you for using our matching service.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item fade-in">
+            <div class="faq-question">
+              How quickly can I get service installed?
+            </div>
+            <div class="faq-answer">
+              <p>
+                Installation times vary by provider and location, but typically
+                we can help schedule installation within 5-7 business days after
+                you select a plan. Some providers offer even faster installation
+                in certain areas.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item fade-in">
+            <div class="faq-question">Do you service rural areas?</div>
+            <div class="faq-answer">
+              <p>
+                Yes! We work with providers that offer service in both urban and
+                rural areas. While options may be more limited in some rural
+                locations, we'll help you find the best available solution for
+                your area.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container footer-content">
+        <div class="footer-logo">
+          <svg
+            class="footer-logo-svg"
+            viewBox="0 0 50 50"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle cx="25" cy="25" r="20" stroke="white" stroke-width="2" />
+            <path
+              d="M25 5C25 5 30 10 30 15C30 20 25 25 25 25"
+              stroke="#90E0EF"
+              stroke-width="2"
+            />
+            <path
+              d="M25 5C25 5 35 10 35 20C35 30 25 35 25 35"
+              stroke="#90E0EF"
+              stroke-width="2"
+            />
+            <circle cx="25" cy="25" r="5" fill="white" />
+          </svg>
+          <span class="footer-logo-text">FiberFast Deals</span>
+        </div>
+
+        <p class="footer-tagline">Connecting You to Speed & Savings</p>
+
+        <a
+          href="http://facebook.com/fiberfastdeals"
+          target="_blank"
+          rel="noopener"
+          class="btn btn-large"
+          >Connect With Us on Facebook</a
+        >
+
+        <p class="footer-copyright">
+          © <span id="current-year"></span> FiberFast Deals. All rights
+          reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "FiberFast Deals",
+        "description": "Helping you find the best internet deals from leading providers like Spectrum, Xfinity, AT&T, and Verizon.",
+        "url": "http://fibrefast.rf.gd/",
+        "telephone": "",
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "USA"
+        },
+        "sameAs": ["http://facebook.com/fiberfastdeals"],
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "http://fibrefast.rf.gd/"
+        }
+      }
+    </script>
+
+    <!-- JavaScript -->
+    <script>
+      // Set current year for copyright
+      document.getElementById("current-year").textContent =
+        new Date().getFullYear();
+
+      // Mobile menu toggle
+      const mobileToggle = document.getElementById("mobile-toggle");
+      const navMenu = document.getElementById("nav-menu");
+
+      mobileToggle.addEventListener("click", () => {
+        navMenu.classList.toggle("active");
+        mobileToggle.setAttribute(
+          "aria-expanded",
+          navMenu.classList.contains("active") ? "true" : "false"
+        );
+      });
+
+      // Close mobile menu when clicking on nav links
+      const navLinks = document.querySelectorAll(".nav-link");
+      navLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          navMenu.classList.remove("active");
+          mobileToggle.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      // FAQ accordion functionality
+      const faqItems = document.querySelectorAll(".faq-item");
+      faqItems.forEach((item) => {
+        const question = item.querySelector(".faq-question");
+        question.addEventListener("click", () => {
+          item.classList.toggle("active");
+        });
+      });
+
+      // Fade-in animation on scroll
+      const fadeElements = document.querySelectorAll(".fade-in");
+
+      function checkFade() {
+        fadeElements.forEach((element) => {
+          const elementTop = element.getBoundingClientRect().top;
+          const elementVisible = 150;
+
+          if (elementTop < window.innerHeight - elementVisible) {
+            element.classList.add("visible");
+          }
+        });
+      }
+
+      // Initial check and then on scroll
+      window.addEventListener("load", checkFade);
+      window.addEventListener("scroll", checkFade);
+
+      // Reduce motion for users who prefer it
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document
+          .querySelectorAll(".wave-animation, .fade-in")
+          .forEach((element) => {
+            element.style.animation = "none";
+          });
+      }
+    </script>
+  </body>
+</html>
